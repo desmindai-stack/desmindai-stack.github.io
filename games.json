@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "appStoreProviderToken": "",
+  "games": [
+    {
+      "id": "tarmacjam",
+      "name": "Tarmac Jam: Bag Loop",
+      "tagline": {
+        "en": "Sort the bags, clear the belt!",
+        "tr": "Valizleri ayır, bandı boşalt!",
+        "es": "¡Ordena las maletas y vacía la cinta!",
+        "pt": "Organize as malas e libere a esteira!",
+        "de": "Sortiere die Koffer, leere das Band!",
+        "fr": "Trie les valises, vide le tapis !",
+        "it": "Smista le valigie, libera il nastro!",
+        "id": "Pilah koper, kosongkan sabuknya!"
+      },
+      "icon": "https://desmindai-stack.github.io/icons/tarmacjam.png",
+      "bundleId": "com.tarmacjam.app",
+      "appStore": "https://apps.apple.com/app/id6842660252",
+      "googlePlay": "",
+      "hidden": true
+    }
+  ]
+}
