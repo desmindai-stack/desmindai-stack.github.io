@@ -254,6 +254,9 @@ h1, h2, h3 {
   box-shadow: 0 0 0 4px rgba(255, 210, 63, 0.22);
   flex: none;
 }
+.yakinda.gelistirme { border-color: rgba(201, 210, 240, 0.6); }
+.yakinda.gelistirme::before { background: var(--soluk); box-shadow: 0 0 0 4px rgba(201, 210, 240, 0.2); }
+.kahraman.tek { padding-bottom: 48px; }
 .magaza-dugme {
   display: inline-flex;
   align-items: center;
@@ -429,6 +432,7 @@ h1, h2, h3 {
 
   .sol { display: block; }
   .giris { margin: 22px 0 10px; }
+  .tek .yakinda { margin-top: 22px; }
   .kahraman {
     grid-template-columns: 1fr auto;
     align-items: center;
